@@ -19,3 +19,5 @@ def in_tiep():
  
 if __name__ == "__main__": 
     print("Hàng đợi in phòng máy")
+
+def gui_lenh_in(ma_sv, so_trang):
